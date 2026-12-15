@@ -1533,7 +1533,8 @@ table th, table td {
 .ist-hm a.ist-hm-au:hover{color:#00648F}
 .ist-hm time{color:#5A6B7B}
 .ist-gpref{display:inline-flex; align-items:center; gap:8px; max-width:100%; margin:0; padding:7px 12px 7px 10px; border:1.5px solid #D9DDE1; border-radius:12px; background:#fff;
-  color:#111; text-decoration:none; transition:border-color .2s, box-shadow .2s, transform .2s}
+  color:#111; text-decoration:none; transition:border-color .2s, box-shadow .2s, transform .2s;
+  font:inherit; text-align:left; text-transform:none; letter-spacing:0; line-height:normal; min-height:0; cursor:pointer}
 .ist-gpref:hover{border-color:#0077A8; box-shadow:0 8px 20px rgba(0,46,90,.10); transform:translateY(-1px); color:#111}
 .ist-gpref:focus-visible{outline:2px solid #0077A8; outline-offset:3px}
 .ist-gpref-g{flex:none; width:22px; height:22px}
@@ -1555,11 +1556,11 @@ table th, table td {
 #ist-sb-form .ist-sb-ttl{margin:0 0 4px; font:800 18px/1.3 Montserrat,sans-serif; color:var(--c-dark)}
 #ist-sb-form .ist-sb-sub{margin:0 0 14px; font-size:13px; line-height:1.5; color:var(--c-muted)}
 #ist-sb-form .wpcf7-form label:has(> .wpcf7-form-control-wrap > select.ist-ct-type){font-size:13px; font-weight:600; color:var(--c-ink)}
-#ist-sb-form a.ist-sb-zalo{display:flex; align-items:center; justify-content:center; gap:8px; width:100%; min-height:44px; margin:10px 0 0; padding:0 10px;
+#ist-sb-form button.ist-sb-zalo{display:flex; border:0; cursor:pointer; text-transform:none; letter-spacing:0; align-items:center; justify-content:center; gap:8px; width:100%; min-height:44px; margin:10px 0 0; padding:0 10px;
   border-radius:12px; background:#0068FF; color:#fff; font:700 14px/1.2 Montserrat,sans-serif; white-space:nowrap; text-decoration:none;
   box-shadow:0 8px 20px rgba(0,104,255,.22); transition:background .2s, box-shadow .2s}
-#ist-sb-form a.ist-sb-zalo:hover{background:#0057D6; color:#fff; box-shadow:0 8px 20px rgba(0,104,255,.3)}
-#ist-sb-form a.ist-sb-zalo:focus-visible{outline:2px solid #0057D6; outline-offset:2px}
+#ist-sb-form button.ist-sb-zalo:hover{background:#0057D6; color:#fff; box-shadow:0 8px 20px rgba(0,104,255,.3)}
+#ist-sb-form button.ist-sb-zalo:focus-visible{outline:2px solid #0057D6; outline-offset:2px}
 #ist-sb-form .ist-sb-zic{flex:none; display:inline-flex; width:26px; height:26px; padding:2px; box-sizing:border-box; border-radius:7px; overflow:hidden; background:#007FF7; box-shadow:0 0 0 2px #fff}
 #ist-sb-form .ist-sb-zic img{width:100%; height:100%; display:block; margin:0}
 #ist-sb-form .ist-sb-card{container-type:inline-size}
@@ -1567,6 +1568,9 @@ table th, table td {
 </style>
 <style id="ist-related-css">
 .related-articles-section .related-articles-title{text-align:left}
+</style>
+<style id="ist-share-css">
+.share-buttons-wrapper button.share-button{padding:0; border:0; min-height:0; margin:0; font:inherit; letter-spacing:0; text-transform:none; vertical-align:middle; cursor:pointer; box-shadow:none}
 </style>
 </head>
 
@@ -2829,7 +2833,7 @@ sales.insieutoc@gmail.com
 		<!-- <p class="entry-category is-xsmall">
 	<a href="https://insieutoc.vn/kien-thuc/" rel="category tag">Kiến thức</a>, <a href="https://insieutoc.vn/mau-thiet-ke/" rel="category tag">Mẫu thiết kế</a></p> -->
 
-<h1 class="entry-title">50 mẫu poster đẹp sáng tạo truyền cảm hứng</h1><div class="entry-divider is-divider small"></div>			<div class="ist-hrow"><p class="ist-hm"><span class="ist-hm-i"><svg class="ist-hm-ico" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><circle cx="12" cy="8" r="4"/><path d="M4 21a8 8 0 0 1 16 0"/></svg>bởi <a class="ist-hm-au" href="https://insieutoc.vn/pham-dang-hung/" rel="author">Phạm Đăng Hưng</a></span><span class="ist-hm-i"><svg class="ist-hm-ico" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><rect x="3" y="5" width="18" height="16" rx="2"/><path d="M3 10h18M8 3v4M16 3v4"/></svg>Cập nhật <time datetime="2026-12-12T14:47:58+07:00">12/12/2026</time></span></p><a class="ist-gpref" href="https://www.google.com/preferences/source?q=insieutoc.vn" target="_blank" rel="noopener"><svg class="ist-gpref-g" viewBox="0 0 48 48" aria-hidden="true" focusable="false"><path fill="#EA4335" d="M24 9.5c3.54 0 6.71 1.22 9.21 3.6l6.85-6.85C35.9 2.38 30.47 0 24 0 14.62 0 6.51 5.38 2.56 13.22l7.98 6.19C12.43 13.72 17.74 9.5 24 9.5z"/><path fill="#4285F4" d="M46.98 24.55c0-1.57-.15-3.09-.38-4.55H24v9.02h12.94c-.58 2.96-2.26 5.48-4.78 7.18l7.73 6c4.51-4.18 7.09-10.36 7.09-17.65z"/><path fill="#FBBC05" d="M10.53 28.59c-.48-1.45-.76-2.99-.76-4.59s.27-3.14.76-4.59l-7.98-6.19C.92 16.46 0 20.12 0 24c0 3.88.92 7.54 2.56 10.78l7.97-6.19z"/><path fill="#34A853" d="M24 48c6.48 0 11.93-2.13 15.89-5.81l-7.73-6c-2.15 1.45-4.92 2.3-8.16 2.3-6.26 0-11.57-4.22-13.47-9.91l-7.98 6.19C6.51 42.62 14.62 48 24 48z"/></svg><span class="ist-gpref-t">Thêm <b>In Siêu Tốc</b> làm nguồn ưu tiên trên Google</span><svg class="ist-gpref-arr" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a></div>
+<h1 class="entry-title">50 mẫu poster đẹp sáng tạo truyền cảm hứng</h1><div class="entry-divider is-divider small"></div>			<div class="ist-hrow"><p class="ist-hm"><span class="ist-hm-i"><svg class="ist-hm-ico" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><circle cx="12" cy="8" r="4"/><path d="M4 21a8 8 0 0 1 16 0"/></svg>bởi <a class="ist-hm-au" href="https://insieutoc.vn/pham-dang-hung/" rel="author">Phạm Đăng Hưng</a></span><span class="ist-hm-i"><svg class="ist-hm-ico" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><rect x="3" y="5" width="18" height="16" rx="2"/><path d="M3 10h18M8 3v4M16 3v4"/></svg>Cập nhật <time datetime="2026-12-12T14:47:58+07:00">12/12/2026</time></span></p><button type="button" class="ist-gpref" onclick="window.open('https://www.google.com/preferences/source?q=insieutoc.vn','_blank','noopener')"><svg class="ist-gpref-g" viewBox="0 0 48 48" aria-hidden="true" focusable="false"><path fill="#EA4335" d="M24 9.5c3.54 0 6.71 1.22 9.21 3.6l6.85-6.85C35.9 2.38 30.47 0 24 0 14.62 0 6.51 5.38 2.56 13.22l7.98 6.19C12.43 13.72 17.74 9.5 24 9.5z"/><path fill="#4285F4" d="M46.98 24.55c0-1.57-.15-3.09-.38-4.55H24v9.02h12.94c-.58 2.96-2.26 5.48-4.78 7.18l7.73 6c4.51-4.18 7.09-10.36 7.09-17.65z"/><path fill="#FBBC05" d="M10.53 28.59c-.48-1.45-.76-2.99-.76-4.59s.27-3.14.76-4.59l-7.98-6.19C.92 16.46 0 20.12 0 24c0 3.88.92 7.54 2.56 10.78l7.97-6.19z"/><path fill="#34A853" d="M24 48c6.48 0 11.93-2.13 15.89-5.81l-7.73-6c-2.15 1.45-4.92 2.3-8.16 2.3-6.26 0-11.57-4.22-13.47-9.91l-7.98 6.19C6.51 42.62 14.62 48 24 48z"/></svg><span class="ist-gpref-t">Thêm <b>In Siêu Tốc</b> làm nguồn ưu tiên trên Google</span><svg class="ist-gpref-arr" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M5 12h14M13 6l6 6-6 6"/></svg></button></div>
         	</div><!-- .entry-header -->
 
 						<div class="entry-image relative">
@@ -2956,30 +2960,82 @@ sales.insieutoc@gmail.com
 <div class="blog-share-buttons">
 	<p class="blog-share-buttons__label">Chia sẻ bài viết:</p>
 	<div class="share-buttons-wrapper">
-		<a href="https://www.facebook.com/sharer/sharer.php?u=https%3A%2F%2Finsieutoc.vn%2Fmau-poster-dep%2F" target="_blank" rel="noopener noreferrer" class="share-button share-facebook" style="display: inline-block; width: 40px; height: 40px; border-radius: 50%; background-color: #1877f2; color: #fff; text-align: center; line-height: 40px; text-decoration: none; transition: transform 0.3s ease;">
+		<button type="button" class="share-button share-facebook" style="display: inline-block; width: 40px; height: 40px; border-radius: 50%; background-color: #1877f2; color: #fff; text-align: center; line-height: 40px; text-decoration: none; transition: transform 0.3s ease;" aria-label="Chia sẻ lên Facebook" onclick="window.open(&#x27;https://www.facebook.com/sharer/sharer.php?u=https%3A%2F%2Finsieutoc.vn%2Fmau-poster-dep%2F&#x27;,&#x27;_blank&#x27;,&#x27;noopener&#x27;)">
 			<span style="font-size: 18px; font-weight: bold;">f</span>
-		</a>
-		<a href="mailto:?subject=50+m%E1%BA%ABu+poster+%C4%91%E1%BA%B9p+s%C3%A1ng+t%E1%BA%A1o+truy%E1%BB%81n+c%E1%BA%A3m+h%E1%BB%A9ng&body=https%3A%2F%2Finsieutoc.vn%2Fmau-poster-dep%2F" class="share-button share-email" style="display: inline-block; width: 40px; height: 40px; border-radius: 50%; background-color: #000; color: #fff; text-align: center; line-height: 40px; text-decoration: none; transition: transform 0.3s ease;">
+		</button>
+		<button type="button" class="share-button share-email" style="display: inline-block; width: 40px; height: 40px; border-radius: 50%; background-color: #000; color: #fff; text-align: center; line-height: 40px; text-decoration: none; transition: transform 0.3s ease;" aria-label="Chia sẻ qua Email" onclick="location.href=&#x27;mailto:?subject=50+m%E1%BA%ABu+poster+%C4%91%E1%BA%B9p+s%C3%A1ng+t%E1%BA%A1o+truy%E1%BB%81n+c%E1%BA%A3m+h%E1%BB%A9ng&amp;body=https%3A%2F%2Finsieutoc.vn%2Fmau-poster-dep%2F&#x27;">
 			<svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" style="vertical-align: middle;">
 				<path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"></path>
 				<polyline points="22,6 12,13 2,6"></polyline>
 			</svg>
-		</a>
-		<a href="https://www.linkedin.com/shareArticle?mini=true&url=https%3A%2F%2Finsieutoc.vn%2Fmau-poster-dep%2F&title=50+m%E1%BA%ABu+poster+%C4%91%E1%BA%B9p+s%C3%A1ng+t%E1%BA%A1o+truy%E1%BB%81n+c%E1%BA%A3m+h%E1%BB%A9ng" target="_blank" rel="noopener noreferrer" class="share-button share-linkedin" style="display: inline-block; width: 40px; height: 40px; border-radius: 50%; background-color: #0077b5; color: #fff; text-align: center; line-height: 40px; text-decoration: none; transition: transform 0.3s ease;">
+		</button>
+		<button type="button" class="share-button share-linkedin" style="display: inline-block; width: 40px; height: 40px; border-radius: 50%; background-color: #0077b5; color: #fff; text-align: center; line-height: 40px; text-decoration: none; transition: transform 0.3s ease;" aria-label="Chia sẻ lên LinkedIn" onclick="window.open(&#x27;https://www.linkedin.com/shareArticle?mini=true&amp;url=https%3A%2F%2Finsieutoc.vn%2Fmau-poster-dep%2F&amp;title=50+m%E1%BA%ABu+poster+%C4%91%E1%BA%B9p+s%C3%A1ng+t%E1%BA%A1o+truy%E1%BB%81n+c%E1%BA%A3m+h%E1%BB%A9ng&#x27;,&#x27;_blank&#x27;,&#x27;noopener&#x27;)">
 			<span style="font-size: 14px; font-weight: bold;">in</span>
-		</a>
-		<a href="https://www.tumblr.com/widgets/share/tool?canonicalUrl=https%3A%2F%2Finsieutoc.vn%2Fmau-poster-dep%2F&title=50+m%E1%BA%ABu+poster+%C4%91%E1%BA%B9p+s%C3%A1ng+t%E1%BA%A1o+truy%E1%BB%81n+c%E1%BA%A3m+h%E1%BB%A9ng" target="_blank" rel="noopener noreferrer" class="share-button share-tumblr" style="display: inline-block; width: 40px; height: 40px; border-radius: 50%; background-color: #36465d; color: #fff; text-align: center; line-height: 40px; text-decoration: none; transition: transform 0.3s ease;">
+		</button>
+		<button type="button" class="share-button share-tumblr" style="display: inline-block; width: 40px; height: 40px; border-radius: 50%; background-color: #36465d; color: #fff; text-align: center; line-height: 40px; text-decoration: none; transition: transform 0.3s ease;" aria-label="Chia sẻ lên Tumblr" onclick="window.open(&#x27;https://www.tumblr.com/widgets/share/tool?canonicalUrl=https%3A%2F%2Finsieutoc.vn%2Fmau-poster-dep%2F&amp;title=50+m%E1%BA%ABu+poster+%C4%91%E1%BA%B9p+s%C3%A1ng+t%E1%BA%A1o+truy%E1%BB%81n+c%E1%BA%A3m+h%E1%BB%A9ng&#x27;,&#x27;_blank&#x27;,&#x27;noopener&#x27;)">
 			<span style="font-size: 16px; font-weight: bold;">t</span>
-		</a>
-		<a href="https://t.me/share/url?url=https%3A%2F%2Finsieutoc.vn%2Fmau-poster-dep%2F&text=50+m%E1%BA%ABu+poster+%C4%91%E1%BA%B9p+s%C3%A1ng+t%E1%BA%A1o+truy%E1%BB%81n+c%E1%BA%A3m+h%E1%BB%A9ng" target="_blank" rel="noopener noreferrer" class="share-button share-telegram" style="display: inline-block; width: 40px; height: 40px; border-radius: 50%; background-color: #0088cc; color: #fff; text-align: center; line-height: 40px; text-decoration: none; transition: transform 0.3s ease;">
+		</button>
+		<button type="button" class="share-button share-telegram" style="display: inline-block; width: 40px; height: 40px; border-radius: 50%; background-color: #0088cc; color: #fff; text-align: center; line-height: 40px; text-decoration: none; transition: transform 0.3s ease;" aria-label="Chia sẻ qua Telegram" onclick="window.open(&#x27;https://t.me/share/url?url=https%3A%2F%2Finsieutoc.vn%2Fmau-poster-dep%2F&amp;text=50+m%E1%BA%ABu+poster+%C4%91%E1%BA%B9p+s%C3%A1ng+t%E1%BA%A1o+truy%E1%BB%81n+c%E1%BA%A3m+h%E1%BB%A9ng&#x27;,&#x27;_blank&#x27;,&#x27;noopener&#x27;)">
 			<svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" style="vertical-align: middle;">
 				<path d="M21 5L2 12.5l7 2M21 5l-7 15-3-7-7-2M21 5l-10 10"></path>
 			</svg>
-		</a>
+		</button>
 	</div>
 </div>
 
-	<div class="related-articles-section">
+	
+
+            </div>
+        </div><!-- .article-inner -->
+    </article><!-- #-15011 -->
+
+
+
+
+<div id="comments" class="comments-area">
+
+	
+	
+	
+	
+</div>
+	</div>
+
+			<div class="post-sidebar large-3 col-first col">
+			<div id="sticky-sidebar" class="additional-sidebar sticky-sidebar">
+				<div class="sidebar__inner">
+<div id="ist-sb-form"><div class="ist-sb-card">
+<p class="ist-sb-ttl">Nhận báo giá in</p>
+<p class="ist-sb-sub">Để lại tên và số điện thoại, chúng tôi liên hệ báo giá.</p>
+<div class="wpcf7 no-js" id="wpcf7-f22972-p21687-o1" lang="vi" dir="ltr">
+<div class="screen-reader-response"><p role="status" aria-live="polite" aria-atomic="true"></p> <ul></ul></div>
+<form action="/#wpcf7-f22972-p21687-o1" method="post" class="wpcf7-form init" enctype="multipart/form-data" aria-label="Form liên hệ" novalidate="novalidate" data-status="init">
+<div style="display: none;">
+<input type="hidden" name="_wpcf7" value="22972" />
+<input type="hidden" name="_wpcf7_version" value="5.9.8" />
+<input type="hidden" name="_wpcf7_locale" value="vi" />
+<input type="hidden" name="_wpcf7_unit_tag" value="wpcf7-f22972-p21687-o1" />
+<input type="hidden" name="_wpcf7_container_post" value="21687" />
+<input type="hidden" name="_wpcf7_posted_data_hash" value="" />
+</div>
+<p class="ist-f1"><label>Bạn cần<br /><span class="wpcf7-form-control-wrap" data-name="your-type"><select class="wpcf7-form-control wpcf7-select ist-ct-type" name="your-type" aria-invalid="false"><option value="Báo giá in ấn">Báo giá in ấn</option><option value="Hỗ trợ đơn hàng đã đặt">Hỗ trợ đơn hàng đã đặt</option><option value="Hợp tác">Hợp tác</option><option value="Khác">Khác</option></select></span></label></p>
+<p class="ist-f2"><label>Họ và tên <span class="ist-req" aria-hidden="true">*</span><br /><span class="wpcf7-form-control-wrap" data-name="your-name"><input class="wpcf7-form-control wpcf7-text wpcf7-validates-as-required" type="text" name="your-name" placeholder="Nguyễn Văn A" aria-required="true" required autocomplete="name" aria-invalid="false" value="" /></span></label></p>
+<p class="ist-f2"><label>Số điện thoại / Zalo <span class="ist-req" aria-hidden="true">*</span><br /><span class="wpcf7-form-control-wrap" data-name="your-phone"><input class="wpcf7-form-control wpcf7-text wpcf7-validates-as-required" type="tel" name="your-phone" placeholder="0903 xxx xxx" aria-required="true" required autocomplete="tel" inputmode="tel" aria-invalid="false" value="" /></span></label></p>
+<p class="ist-f2 ist-ct-email"><label>Email<br /><span class="wpcf7-form-control-wrap" data-name="your-email"><input class="wpcf7-form-control wpcf7-text" type="email" name="your-email" placeholder="ten@email.com" autocomplete="email" aria-invalid="false" value="" /></span></label></p>
+<p class="ist-f1"><label><span class="ist-ct-notel">Nội dung</span><br /><span class="wpcf7-form-control-wrap" data-name="your-note"><textarea class="wpcf7-form-control wpcf7-textarea" name="your-note" rows="3" placeholder="Kích thước, số lượng, chất liệu…" aria-invalid="false"></textarea></span></label></p>
+<datalist id="ist-ct-svc"><option value="In decal"></option><option value="In tem nhãn"></option><option value="In catalogue"></option><option value="In túi giấy"></option><option value="In tờ rơi"></option><option value="In hộp giấy"></option><option value="In name card"></option><option value="In brochure"></option><option value="In phiếu bảo hành"></option><option value="In bìa hồ sơ"></option><option value="In gift/voucher"></option><option value="In giấy tiêu đề"></option><option value="In biểu mẫu"></option><option value="In menu"></option><option value="In bao thư"></option><option value="In vé giữ xe"></option><option value="In poster"></option><option value="In lịch"></option></datalist>
+<p class="ist-ct-submit"><input class="wpcf7-form-control wpcf7-submit has-spinner" type="submit" value="Gửi yêu cầu báo giá ngay" /></p><p style="display: none !important;" class="akismet-fields-container" data-prefix="_wpcf7_ak_"><label>&#916;<textarea name="_wpcf7_ak_hp_textarea" cols="45" rows="8" maxlength="100"></textarea></label><input type="hidden" id="ak_js_1" name="_wpcf7_ak_js" value="232"/><script type="text/rocketlazyloadscript">document.getElementById( "ak_js_1" ).setAttribute( "value", ( new Date() ).getTime() );</script></p><div class="wpcf7-response-output" aria-hidden="true"></div>
+</form>
+</div>
+<button type="button" class="ist-sb-zalo" onclick="window.open('https://zalo.me/0903796829','_blank','noopener')"><span class="ist-sb-zic"><img src="wp-content/uploads/2024/12/zalo-1.png" width="26" height="26" alt=""></span><span>Chat Zalo<span class="ist-sb-znum"> 0903 79 68 29</span></span></button>
+</div></div>
+</div>
+			</div>
+		</div><!-- .post-sidebar -->
+		
+</div>
+<div class="row ist-rel-row"><div class="large-12 col">
+<div class="related-articles-section">
 		<div class="related-articles-title">BÀI VIẾT LIÊN QUAN</div>
 		<div class="related-articles-wrapper related-articles-slide">
 							<div class="related-article-item">
@@ -3062,56 +3118,8 @@ sales.insieutoc@gmail.com
 				</div>
 					</div>
 	</div>
-
-            </div>
-        </div><!-- .article-inner -->
-    </article><!-- #-15011 -->
-
-
-
-
-<div id="comments" class="comments-area">
-
-	
-	
-	
-	
-</div>
-	</div>
-
-			<div class="post-sidebar large-3 col-first col">
-			<div id="sticky-sidebar" class="additional-sidebar sticky-sidebar">
-				<div class="sidebar__inner">
-<div id="ist-sb-form"><div class="ist-sb-card">
-<p class="ist-sb-ttl">Nhận báo giá in</p>
-<p class="ist-sb-sub">Để lại tên và số điện thoại, chúng tôi liên hệ báo giá.</p>
-<div class="wpcf7 no-js" id="wpcf7-f22972-p21687-o1" lang="vi" dir="ltr">
-<div class="screen-reader-response"><p role="status" aria-live="polite" aria-atomic="true"></p> <ul></ul></div>
-<form action="/#wpcf7-f22972-p21687-o1" method="post" class="wpcf7-form init" enctype="multipart/form-data" aria-label="Form liên hệ" novalidate="novalidate" data-status="init">
-<div style="display: none;">
-<input type="hidden" name="_wpcf7" value="22972" />
-<input type="hidden" name="_wpcf7_version" value="5.9.8" />
-<input type="hidden" name="_wpcf7_locale" value="vi" />
-<input type="hidden" name="_wpcf7_unit_tag" value="wpcf7-f22972-p21687-o1" />
-<input type="hidden" name="_wpcf7_container_post" value="21687" />
-<input type="hidden" name="_wpcf7_posted_data_hash" value="" />
-</div>
-<p class="ist-f1"><label>Bạn cần<br /><span class="wpcf7-form-control-wrap" data-name="your-type"><select class="wpcf7-form-control wpcf7-select ist-ct-type" name="your-type" aria-invalid="false"><option value="Báo giá in ấn">Báo giá in ấn</option><option value="Hỗ trợ đơn hàng đã đặt">Hỗ trợ đơn hàng đã đặt</option><option value="Hợp tác">Hợp tác</option><option value="Khác">Khác</option></select></span></label></p>
-<p class="ist-f2"><label>Họ và tên <span class="ist-req" aria-hidden="true">*</span><br /><span class="wpcf7-form-control-wrap" data-name="your-name"><input class="wpcf7-form-control wpcf7-text wpcf7-validates-as-required" type="text" name="your-name" placeholder="Nguyễn Văn A" aria-required="true" required autocomplete="name" aria-invalid="false" value="" /></span></label></p>
-<p class="ist-f2"><label>Số điện thoại / Zalo <span class="ist-req" aria-hidden="true">*</span><br /><span class="wpcf7-form-control-wrap" data-name="your-phone"><input class="wpcf7-form-control wpcf7-text wpcf7-validates-as-required" type="tel" name="your-phone" placeholder="0903 xxx xxx" aria-required="true" required autocomplete="tel" inputmode="tel" aria-invalid="false" value="" /></span></label></p>
-<p class="ist-f2 ist-ct-email"><label>Email<br /><span class="wpcf7-form-control-wrap" data-name="your-email"><input class="wpcf7-form-control wpcf7-text" type="email" name="your-email" placeholder="ten@email.com" autocomplete="email" aria-invalid="false" value="" /></span></label></p>
-<p class="ist-f1"><label><span class="ist-ct-notel">Nội dung</span><br /><span class="wpcf7-form-control-wrap" data-name="your-note"><textarea class="wpcf7-form-control wpcf7-textarea" name="your-note" rows="3" placeholder="Kích thước, số lượng, chất liệu…" aria-invalid="false"></textarea></span></label></p>
-<datalist id="ist-ct-svc"><option value="In decal"></option><option value="In tem nhãn"></option><option value="In catalogue"></option><option value="In túi giấy"></option><option value="In tờ rơi"></option><option value="In hộp giấy"></option><option value="In name card"></option><option value="In brochure"></option><option value="In phiếu bảo hành"></option><option value="In bìa hồ sơ"></option><option value="In gift/voucher"></option><option value="In giấy tiêu đề"></option><option value="In biểu mẫu"></option><option value="In menu"></option><option value="In bao thư"></option><option value="In vé giữ xe"></option><option value="In poster"></option><option value="In lịch"></option></datalist>
-<p class="ist-ct-submit"><input class="wpcf7-form-control wpcf7-submit has-spinner" type="submit" value="Gửi yêu cầu báo giá ngay" /></p><p style="display: none !important;" class="akismet-fields-container" data-prefix="_wpcf7_ak_"><label>&#916;<textarea name="_wpcf7_ak_hp_textarea" cols="45" rows="8" maxlength="100"></textarea></label><input type="hidden" id="ak_js_1" name="_wpcf7_ak_js" value="232"/><script type="text/rocketlazyloadscript">document.getElementById( "ak_js_1" ).setAttribute( "value", ( new Date() ).getTime() );</script></p><div class="wpcf7-response-output" aria-hidden="true"></div>
-</form>
-</div>
-<a class="ist-sb-zalo" href="https://zalo.me/0903796829" target="_blank" rel="noopener"><span class="ist-sb-zic"><img src="wp-content/uploads/2024/12/zalo-1.png" width="26" height="26" alt=""></span><span>Chat Zalo<span class="ist-sb-znum"> 0903 79 68 29</span></span></a>
 </div></div>
-</div>
-			</div>
-		</div><!-- .post-sidebar -->
-		
-</div>
+
 
         
 </div><!-- #content .page-wrapper -->

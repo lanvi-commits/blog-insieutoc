@@ -25,6 +25,7 @@ python3 -I mirror.py _raw.html repo/mau-poster-dep
 python3 -I patch.py repo/mau-poster-dep
 python3 -I form_fix.py repo/mau-poster-dep/index.html ../insieutoc-trang-chu-live/site/index.html
 python3 -I head_fix.py repo/mau-poster-dep/index.html
+python3 -I form_compact_fix.py repo/mau-poster-dep/index.html
 ```
 
 ## Sửa trang
@@ -35,3 +36,4 @@ Toàn bộ nội dung nằm trong `index.html`. Ảnh ở `wp-content/uploads/`.
 
 - 15/12/2026: **form sidebar trái** "Đặt in ngay" (4 ô) → form liên hệ của bản sao trang chủ (Bạn cần · Họ tên · SĐT · Email · Sản phẩm · Số lượng · Thời gian cần hàng · Ghi chú · Tải file · nút đỏ "Gửi yêu cầu báo giá ngay"), chép nguyên khối CF7 + CSS + JS từ trang chủ, khung xanh `#00A1E4`, 1 cột vì sidebar rộng 275px. Bỏ tiêu đề "Đặt in ngay". **Sidebar dính khi cuộn** (≥850px) bằng `position:sticky`: theme vốn ghim bằng ScrollMagic nhưng thư viện không được tải nên trên site thật sidebar không dính. Form cao hơn màn hình (vd 1366×768) thì dính theo mép dưới, nút Gửi luôn thấy. **Thôi dính khi tới khối đánh giá ★ 5/5** (`.blog-post-rating`): JS giới hạn chiều cao cột sidebar tới mép trên khối đó. Mobile giữ như theme (form nằm cuối trang). Script `form_fix.py` (ngoài repo, sau `patch.py`).
 - 15/12/2026: **dưới H1** 2 dòng ngày ("Ngày cập nhật : … bởi …" + "ĐĂNG VÀO 02/03/2021 BỞI …") → **1 hàng cùng nút Google** (≥1200px; hẹp hơn thì nút xuống dòng): icon người "bởi **Phạm Đăng Hưng**" (link trang tác giả) · icon lịch "Cập nhật 12/12/2026". Thêm nút **"Thêm In Siêu Tốc làm nguồn ưu tiên trên Google"** (logo Google, mũi tên) → `https://www.google.com/preferences/source?q=insieutoc.vn`, mở tab mới. Bẫy: Flatsome ẩn `time.updated` không kèm `.published` → thẻ `<time>` không được mang class `updated`. Script `head_fix.py` (ngoài repo, sau `form_fix.py`).
+- 15/12/2026: **form sidebar gọn lại** (user chọn hướng "Gọn + mở rộng"): thêm "Nhận báo giá in poster" + 1 câu dẫn; chỉ hiện Bạn cần · Họ và tên · Số điện thoại · nút Gửi; 6 ô không bắt buộc (Email, Sản phẩm, Số lượng, Thời gian, Ghi chú, File) ẩn sau nút "+ Thêm chi tiết (không bắt buộc)" — tên trường CF7 giữ nguyên, chỉ thêm class + CSS. Chọn loại khác "Báo giá in ấn" thì ô "Nội dung cần hỗ trợ" luôn hiện. Chữ gợi ý = ví dụ (Nguyễn Văn A, 0903 xxx xxx, VD: poster A2…). Dưới nút: "hoặc Chat Zalo 0903 79 68 29 →". Khung xanh 12 → 5px. Cao 855 → 482px (mở hết 995px), vừa trọn màn laptop 768px khi dính. Bẫy: chữ nút để `nowrap` làm lưới form nở quá thẻ → ô chạm mép phải; lưới phải `minmax(0,1fr)`. Script `form_compact_fix.py` (ngoài repo, sau `head_fix.py`).
